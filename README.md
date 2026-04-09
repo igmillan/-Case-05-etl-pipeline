@@ -1,4 +1,4 @@
-# Case 05 — Automated ETL Pipeline: Apple Product Signals Unification
+≈# Case 05 — Automated ETL Pipeline: Apple Product Signals Unification
 
 **Author:** Israel Gómez Millán · igm4487@gmail.com · [linkedin.com/in/igm4487](https://linkedin.com/in/igm4487)  
 **Stack:** Python · SQL (SQLite) · pandas · pyarrow  
@@ -217,7 +217,7 @@ print(results["quality_report"]["report_text"])
 
 ---
 
-## Part of the Apple Decision Intelligence Portfolio
+## Part of the Data Science Portfolio
 
 | Case | Topic | Stack |
 |---|---|---|
