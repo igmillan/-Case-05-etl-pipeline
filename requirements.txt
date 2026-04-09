@@ -1,0 +1,29 @@
+# requirements.txt
+# Case 05 — Automated ETL Pipeline: Apple Product Signals Unification
+# Author: Israel Gómez Millán · igm4487@gmail.com
+#
+# Install: pip install -r requirements.txt
+#
+# Python version: >= 3.9
+
+# ── Core data stack ───────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ── SQL and database ──────────────────────────────────────────
+# sqlite3 is part of Python's standard library — no install needed
+
+# ── Parquet I/O ───────────────────────────────────────────────
+pyarrow>=12.0.0
+
+# ── Visualization ─────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ── Notebook execution ────────────────────────────────────────
+jupyter>=1.0.0
+nbformat>=5.9.0
+nbconvert>=7.0.0
+
+# ── Utilities (standard library — no install needed) ──────────
+# os, sys, logging, sqlite3, pathlib, datetime, argparse, json, re

@@ -1,0 +1,49 @@
+# .gitignore
+# Case 05 — Automated ETL Pipeline: Apple Product Signals Unification
+
+# ── Generated data directories ────────────────────────────────
+data/
+output/
+logs/
+
+# ── Power BI data exports (never commit raw data) ─────────────
+dashboards/powerbi_dataset.csv
+
+# ── Internal-only documentation ───────────────────────────────
+docs/INSTRUCTIVO_PBIX.md
+
+# ── Jupyter artifacts ─────────────────────────────────────────
+.ipynb_checkpoints/
+*_executed.ipynb
+
+# ── Python cache ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ──────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── OS artifacts ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE artifacts ─────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── Environment variables ─────────────────────────────────────
+.env
+.env.local
+
+# ── Temporary files ───────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.swp
